@@ -10,7 +10,6 @@
   },
   "devFiles": [
     "frontend/node_modules",
-    "frontend/src",
     "frontend/.vite",
     "frontend/vite.config.*",
     "frontend/eslint.config.js",

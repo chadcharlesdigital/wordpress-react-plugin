@@ -1,6 +1,5 @@
 import { execSync } from "child_process";
 import { createRequire } from "module";
-import { rmSync, existsSync } from "fs";
 import { resolve, dirname, basename } from "path";
 import { fileURLToPath } from "url";
 
@@ -24,18 +23,7 @@ execSync("npm install", { cwd: resolve(root, "frontend"), stdio: "inherit" });
 console.log("→ Building frontend...");
 execSync("npm run build", { cwd: resolve(root, "frontend"), stdio: "inherit" });
 
-// 2. Clean up build artifacts before zipping
-console.log("→ Cleaning up build artifacts...");
-const toRemove = ["frontend/node_modules", "frontend/src"];
-for (const f of toRemove) {
-  const target = resolve(root, f);
-  if (existsSync(target)) {
-    rmSync(target, { recursive: true, force: true });
-    console.log(`  removed ${f}`);
-  }
-}
-
-// 3. Zip, excluding dev files
+// 2. Zip, excluding dev files
 // Each entry gets two exclude patterns: exact path and wildcard for directory contents
 console.log("→ Creating zip...");
 const excludes = devFiles

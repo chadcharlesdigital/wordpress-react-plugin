@@ -22,7 +22,7 @@ Clone it, rename it, and start building — the plumbing is already done.
 ### 1. Clone and rename
 
 ```bash
-git clone https://github.com/your-username/wp-react-plugin.git my-plugin
+git clone https://github.com/chadcharlesdigital/wordpress-react-plugin.git my-plugin
 cd my-plugin
 ```
 
