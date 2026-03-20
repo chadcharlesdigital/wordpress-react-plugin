@@ -1,0 +1,27 @@
+{
+  "name": "wp-react-plugin-build",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build-plugin": "node scripts/build-plugin.js"
+  },
+  "config": {
+    "outputPath": "."
+  },
+  "devFiles": [
+    "frontend/node_modules",
+    "frontend/src",
+    "frontend/.vite",
+    "frontend/vite.config.*",
+    "frontend/eslint.config.js",
+    "frontend/index.html",
+    "frontend/package.json",
+    "frontend/package-lock.json",
+    "frontend/CLAUDE.md",
+    "scripts",
+    "package.json",
+    ".git",
+    ".gitignore",
+    "*.md"
+  ]
+}
